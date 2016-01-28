@@ -1,4 +1,3 @@
-# Project Plan 
 13 weeks 
 
 9 basic, 20 med, 7 high
