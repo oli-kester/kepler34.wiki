@@ -12,7 +12,7 @@ average 2.8 tasks a week - perhaps 4 a week to begin with simpler ones
 
 - [x] Swap default on midi autoconnect to second value (add to config file)
 
-- [ ] Recent files list
+- [x] Recent files list
 
 - [x] Don't take loop & scene change inputs when renaming scenes <- fixed in http://www.subatomicglue.com/seq24/
 
