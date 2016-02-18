@@ -166,7 +166,7 @@ Feature ideas postponed for various reasons, see the detail for each one.
 
     During my time with the program, I sometimes noticed that the program would get slightly out of step with the main Jack sync, causing timing issues with other software and hardware. According to the changelog, this has allegedly been fixed in the recent update. I will keep an eye out for this buy, and if it appears again I will investigate. Feature shelved for now.
 
-## Completed
+### Completed
 
 - [x] **Move config file to .config folder in /home**
 
