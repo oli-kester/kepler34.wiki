@@ -135,26 +135,33 @@ By each date heading, all preceding tasks should have be completed
 Thought of as the project progresses, perhaps to be dealt with at the end if I have time - or if they seem pressing.
 
 - [ ] **Add switch in preferences dialog to expose -manual-alsa-ports**
+
     It would be much more user-friendly to have this option switchable in the preferences dialog, rather than having to edit it in a text file. I believe the new default for this setting is the one most users will want, but it can't hurt to still have the option available. 
     
 - [ ] **Snap to row with notes on when opening the sequence editor**
+
     When opening a sequence to edit the notes, the view can sometimes be originally focused on empty space, especially if the notes are at a high or low octave. I would like the window to focus on the first note in the sequence to quickly orient the user. 
 
 - [ ] **Add MIDI manipulation plugin framework** [Simon Katan]
+
     Build an extensible MIDI plugin framework into the application, which allows users to author their own MIDI generation/manipulation systems in a simple text file. These rules are then applied to the sequence data to create new sequences, or alter existing ones in an interesting way.
 
 - [ ] **Add preference to snap / not snap recorded live sequence changes to sequence length**
+
     When live sequence changes are recorded to the song data, they are currently not snapped to the sequence length. It should be possible to choose whether or not they do.
 
 ### Dreams (Unlikely to be worked on, but considered)
 
 - [ ] **Add JACK midi support [Jeremy Jongepier]**
+
     seq24 currently only implements ALSA MIDI connectivity; a bridging application (a2jmidid) must be used to connect to Jack MIDI applications. Jack MIDI is a more modern and future-proof technology, and adding support to the program would improve performance and make it easier to use. 
     
 - [ ] **Port to Qt [Jeremy Jongepier]**
+
     seq24 is displayed using the GTK2 technology. This was made obsolete many years ago, and the program is still yet to be ported across to GTK3. A member of the community suggested switching to the Qt display system, as used by many other Linux audio applications (such as Qtractor and QJackCtl). This would make the GUI more flexible and allow better cross-platform support
 	
 - [ ] **Add a double / half time switch for performances [Simon Katan]**
+
     My supervisor suggested having a switch to play notes back at double/half time temporarily. This is inspired by Jazz musicians, and would increase the live performance possibilities with the program.
     
 ### Shelved
