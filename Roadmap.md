@@ -150,6 +150,10 @@ Thought of as the project progresses, perhaps to be dealt with at the end if I h
 
     When live sequence changes are recorded to the song data, they are currently not snapped to the sequence length. It should be possible to choose whether or not they do.
 
+- [ ] **Space to toggle playback**
+
+    The spacebar should toggle play/pause in line with other audio apps, rather than the current Space/Escape triggering.
+
 ### Dreams (Unlikely to be worked on, but considered)
 
 - [ ] **Add JACK midi support [Jeremy Jongepier]**
