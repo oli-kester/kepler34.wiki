@@ -4,7 +4,7 @@ Some features are credited to members of the community - their names are in [squ
 
 By each date heading, all preceding tasks should have be completed
 
-- [ ] **Add Record in song mode**
+- [x] **Add Record in song mode**
 
     After removing the playback modes, I want to make it possible to record the triggering of loops into the song editor during playback. This will allow for a more traditional recording workflow - like overdubbing onto tape.
 
