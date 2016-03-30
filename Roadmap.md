@@ -154,6 +154,10 @@ Thought of as the project progresses, perhaps to be dealt with at the end if I h
 
     The spacebar should toggle play/pause in line with other audio apps, rather than the current Space/Escape triggering.
 
+- [ ] **Export MIDI sequences**
+
+    It should be possible to export single sequences as a MIDI file, to allow migration between song files. Batch export is also an idea
+
 ### Dreams (Unlikely to be worked on, but considered)
 
 - [ ] **Add JACK midi support [Jeremy Jongepier]**
