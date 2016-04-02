@@ -1,72 +1,75 @@
 Some features are credited to members of the community - their names are in [square brackets]
 
-## Project plan (as of 16th Feb)
+## Project plan (updated 2nd April)
 
 By each date heading, all preceding tasks should have be completed
 
-- [x] **Add Record in song mode**
+- [ ] **Qt version has essential seq24 functionality**
 
-    After removing the playback modes, I want to make it possible to record the triggering of loops into the song editor during playback. This will allow for a more traditional recording workflow - like overdubbing onto tape.
-
-### 19th Feb
-
-(GUI overhaul)
-
-- [ ] **Single window GUI, an IDE style interface, switchable in prefs [Louigi Verona, several others]**
-
-    Many users (myself included) find the multiple windowed architecture of the program difficult to use, and would prefer a single window mode. I intend to provide this using tabs at the top of the window. The old interface will still be available in the preferences dialog. 
-
-### 26th Feb
-
-- [ ] **Darken Song mode (overall dark theme like Ardour?) (user switchable [Jeremy Jongepier] )**
-
-    I find the current colour scheme a bit hard on the eyes - especially the grid inside the song editor. I want to darken the overall interface - but will keep the old theme switchable in the preferences dialog, as suggested by the community. 
+    Ensure that Kepler34 has the basic seq24 functionality (sends/receives MIDI, has song & loop editing)
     
-- [ ] **Horizontal zoom in song mode**
-
-    In the sequence editing window, it is possible to scale the view of the notes (i.e. zoom in and out). This is not currently possible in the song editor, and I feel it would be beneficial to the user experience to support this. 
+### 8th April	    
+    
+- [ ] **Dialog and full saving/loading of user preferences**
 	
+	Complete the preferences dialog, and ensure saving & loading of settings happens properly
+
+- [ ] **Beat indicator**
+
+	Build a proper, visual beat indicator to replace the current placeholder
+
+- [ ] **Sequence thumbnails**
+
+	Port over the animated sequence thumbnails from seq24, and add some buttons to the empty sequence slots
+		
+- [ ] **Loop colouring**
+
+    Inspired by other sequencers such as Ableton Live, being able to colour the sequences would aid recognition for live playback - and make the software more enjoyable to use.	
+
 - [ ] **Add name of scene to the side when in song view**
 
     Scenes (sets of sequences) are named at the bottom of the main window. I would like this to be displayed on the side of the song editor too, to allow quicker recognition of the sequence sets.
+    
+### 15th April        
+            
+- [ ] **Percussion editor**
 
-### 4th March
+    Make Kepler34 more useful for programming percussion instruments by adding a hit-based drum sequence editor.
+    
+- [ ] **Add one shot loops**
 
-- [ ] **Loop colouring**
+    It is common in music performance to trigger a sound once on demand, then have it deactivate. This "one-shot" behaviour is currently only possible in seq24 by activating then de-activating a loop. I want to have a key combination that allows the triggering of loops only once, or to have a each loop's default trigger action configurable in the editor. 
 
-    Inspired by other sequencers such as Ableton Live, being able to colour the sequences would aid recognition for live playback - and make the software more enjoyable to use.
+- [ ] **Midi send if halfway through note (can be enabled / disabled in preferences)**
 	
-- [ ] **Configurable rows/columns in Live window (Yvonnick Noel,Jeremy Jongepier)**
+    If the start of a drawn MIDI sequence has a partial note, none of it is sounded. I think it should be played, as is usually the case with other DAWs (e.g. REAPER). Nevertheless, this behaviour will be configurable in the settings.      
+    
+- [ ] **Relative velocity altering (REAPER style)**
 
-    It was also suggested to make the main window resizeable, but I have decided instead to keep the main window size fixed. Instead, its size will be determined by the number of sequence rows & columns in each set. This will allow the user to different numbers amounts of sequences dependent on their preference and available screen space.
-	
-- [ ] **Label keys correctly on loops past bank 1**
+    Note velocities are currently redrawn in the sequence editor at the current mouse position - you cannot edit the value, only set it as a completely new one. In the REAPER DAW, it is possible to drag the top of each column to change many note velocities relative to their current position - I miss this functionality in seq24.       
 
-    In the main window, keyboard shortcuts are only labelled for sequences on the first window. I do not see why this is the case - someone on the mailing list suggested this was due to there not being enough keys to have mapped to all 1024 possible sequences, but as the shortcuts only affect the ones currently displayed in the main window we only need 32 keys - plenty from a QWERTY keyboard.  
-	
-- [ ] **Window title should just have the song name**
+- [ ] **Add preference to snap / not snap recorded live sequence changes to sequence length**
 
-    Curently the program's window title contains the absolute path to the file currently being edited. This is not done by many other applications and seems messy to me - I would rather just display the .midi file name. 
+    When live sequence changes are recorded to the song data, they are currently not snapped to the sequence length. It should be possible to choose whether or not they do.
+    
+### 22nd April        
 
-- [ ] **New logo**
-	
-    New title logo for Kepler34, other redesigned logos as necessary
-	
-### 11th March
+- [ ] **Space to toggle playback**
 
-- [ ] **With dual screens, remember window placement**
+    The spacebar should toggle play/pause in line with other audio apps, rather than the current Space/Escape triggering.
+    
+- [ ] **Add note stop/panic button (also reset jack sync?)**
 
-    If you reposition the application windows on two monitors, their position is not remembered for the next startup. Some of my favourite programs do this (e.g. Ardour DAW, QtCreator) and I would like kepler34 to do it also. It would make setting up the workstation much quicker, especially if lots of windows are involved.
+    A button to send MIDI-OFF to all note channels will be handy in the case of stuck notes or glitches (within the application or externally). This button could also perform a global Jack sync reset (the need for a sync reset might be lesser if the bug for it is fixed in the 0.93 update).
+    I now think I'll rope this in with the "stop" button.
 
 - [ ] **Click time bar to position transport**
 
     Currently it is not possible to skip to any point in playback - you are only able to restart the playhead at zero by clicking stop, then play. I would like to add the ability to click anywhere on the time ticker at the top of the window to reposition the playhead. If enabled, this change is synchronized to all other Jack connected applications using Jack Sync.
-
+    
 - [ ] **Draw and re-position snap in song mode should behave identically**
 
     It is only possible to draw loops in song mode in multiples on the loop length, e.g. an eight bar loop can only be drawn every eight bars. The only way to get a loop placed outside of these slots is to draw, then drag it to the intended position. It would be handy to be able to start and stop the draw loop sequences anywhere on the sequence roll.
-
-### 18st March
 
 - [ ] **Add redo in song mode**
 
@@ -75,50 +78,27 @@ By each date heading, all preceding tasks should have be completed
 - [ ] **Add Box select in song editor (REAPER style)**
 
     The sequence editor as a left-click box selection tool for editing multiple notes at once - it would be great if this could be done in the song editor too with entire loops - currently Ctrl+Click (one by one) is the only way to multi-select.
+	
+- [ ] **New logo**
+	
+    New title logo for Kepler34, other redesigned logos as necessary
+    
+### 29th April
 
-- [ ] **Allow splitting of song loops at mouse pointer**
+I aim to finish the main project coding by now, to allow me to devote the rest of my time to the report.               
+    
+    
+### Extras
 
-    Middle-clicking a sequence drawn in the song editor causes it to be split in half - this is currently the only way to achieve short versions of longer loops in seq24. For my program, I would like the mouse pointer to be taken into account too - splitting the loop exactly at the pointer's position. This would allow for very precise loop drawing.
+Features that are not essential to the success of this project, but would be nice to add if I have time at the end. Roughly ordered by priority & ease of implementation. 
 
-### 25th March
+- [ ] **Make Qt theme**
 
-- [ ] **Add one shot loops**
-
-    It is common in music performance to trigger a sound once on demand, then have it deactivate. This "one-shot" behaviour is currently only possible in seq24 by activating then de-activating a loop. I want to have a key combination that allows the triggering of loops only once, or to have a each loop's default trigger action configurable in the editor. 
+	Make a custom Qt style for the whole application, darkening the overall look and feel
 
 - [ ] **Add autosave function**
 
     Many applications regularly save a backup copy of the currently opened file, to prevent data loss in the event of a system crash. I would like kepler34 to have this functionality as well.
-
-- [ ] **Midi send if halfway through note (can be enabled / disabled in preferences)**
-	
-    If the start of a drawn MIDI sequence has a partial note, none of it is sounded. I think it should be played, as is usually the case with other DAWs (e.g. REAPER). Nevertheless, this behaviour will be configurable in the settings.  
-
-### 1nd April
-
-- [ ] **Fix bug where certain slots cannot contain loops**
-
-    Whilst working with the program, I frequently came up against the issue of some slots in the main window not allowing loops to be dragged into them. I would like to try and reproduce this bug if possible, and develop a fix. 
-
-- [ ] **Add note stop/panic button (also reset jack sync?)**
-
-    A button to send MIDI-OFF to all note channels will be handy in the case of stuck notes or glitches (within the application or externally). This button could also perform a global Jack sync reset (the need for a sync reset might be lesser if the bug for it is fixed in the 0.93 update). 
-
-- [ ] **Vertical scaling in song & edit mode, easier for visually impaired [Tilo Kremer]**
-
-    The rows containing notes and sequences in both of the editors have non-adjustable heights - which seems to present difficulties for the visually impaired (as reported on the mailing list). Having a vertical zoom would make the application much more usable for these people, and probably everyone else too - especially those on smaller screens.
-
-### 8th April
-
-- [ ] **Relative velocity altering (REAPER style)**
-
-    Note velocities are currently redrawn in the sequence editor at the current mouse position - you cannot edit the value, only set it as a completely new one. In the REAPER DAW, it is possible to drag the top of each column to change many note velocities relative to their current position - I miss this functionality in seq24.
-
-- [ ] **Add configurable defaults for note length / grid snap**
-
-    The note lengths and grip snap granularity are set in each sequence editor window, but the selection is not saved - I would like this to be saved with the project data, and for user defaults to be set in the global preferences.
-
-### 15th April
 
 - [ ] **MIDI learn for controllers**
 
@@ -127,13 +107,39 @@ By each date heading, all preceding tasks should have be completed
 - [ ] **Configurable midi control values for start/stop set in RC file [Yvonnick Noel]**
 
     When using a MIDI loop triggering controller (such as the Novation Launchpad), it is possible to mute and unmute sequences, but is not possible to start and stop playback. Being able to set the MIDI values for these would increase the performance possibilities of the program. 
+    
+- [ ] **Add configurable defaults for note length / grid snap**
 
-### 22nd April
+    The note lengths and grip snap granularity are set in each sequence editor window, but the selection is not saved - I would like this to be saved with the project data, and for user defaults to be set in the global preferences.
+    
+- [ ] **Allow splitting of song loops at mouse pointer**
 
-### New ideas 
+    Middle-clicking a sequence drawn in the song editor causes it to be split in half - this is currently the only way to achieve short versions of longer loops in seq24. For my program, I would like the mouse pointer to be taken into account too - splitting the loop exactly at the pointer's position. This would allow for very precise loop drawing.
+    
+- [ ] **With dual screens, remember window placement**
 
-Thought of as the project progresses, perhaps to be dealt with at the end if I have time - or if they seem pressing.
+    If you reposition the application windows on two monitors, their position is not remembered for the next startup. Some of my favourite programs do this (e.g. Ardour DAW, QtCreator) and I would like kepler34 to do it also. It would make setting up the workstation much quicker, especially if lots of windows are involved.
+    
+- [ ] **Export MIDI sequences**
 
+    It should be possible to export single sequences as a MIDI file, to allow migration between song files. Batch export is also an idea
+    
+- [ ] **Add JACK midi support [Jeremy Jongepier]**
+
+    seq24 currently only implements ALSA MIDI connectivity; a bridging application (a2jmidid) must be used to connect to Jack MIDI applications. Jack MIDI is a more modern and future-proof technology, and adding support to the program would improve performance and make it easier to use. 
+	
+- [ ] **Add a double / half time switch for performances [Simon Katan]**
+
+    My supervisor suggested having a switch to play notes back at double/half time temporarily. This is inspired by Jazz musicians, and would increase the live performance possibilities with the program.
+    
+- [ ] **Add MIDI manipulation plugin framework** [Simon Katan]
+
+    Build an extensible MIDI plugin framework into the application, which allows users to author their own MIDI generation/manipulation systems in a simple text file. These rules are then applied to the sequence data to create new sequences, or alter existing ones in an interesting way. 
+               
+### Implemented on-the-fly
+
+These changes are now going to be made as I code the new interface, rather than added individually as isolated features. Some of these are made much easier with Qt, and hence no longer require as much focused attention       
+           
 - [ ] **Add switch in preferences dialog to expose -manual-alsa-ports**
 
     It would be much more user-friendly to have this option switchable in the preferences dialog, rather than having to edit it in a text file. I believe the new default for this setting is the one most users will want, but it can't hurt to still have the option available. 
@@ -141,36 +147,23 @@ Thought of as the project progresses, perhaps to be dealt with at the end if I h
 - [ ] **Snap to row with notes on when opening the sequence editor**
 
     When opening a sequence to edit the notes, the view can sometimes be originally focused on empty space, especially if the notes are at a high or low octave. I would like the window to focus on the first note in the sequence to quickly orient the user. 
-
-- [ ] **Add MIDI manipulation plugin framework** [Simon Katan]
-
-    Build an extensible MIDI plugin framework into the application, which allows users to author their own MIDI generation/manipulation systems in a simple text file. These rules are then applied to the sequence data to create new sequences, or alter existing ones in an interesting way.
-
-- [ ] **Add preference to snap / not snap recorded live sequence changes to sequence length**
-
-    When live sequence changes are recorded to the song data, they are currently not snapped to the sequence length. It should be possible to choose whether or not they do.
-
-- [ ] **Space to toggle playback**
-
-    The spacebar should toggle play/pause in line with other audio apps, rather than the current Space/Escape triggering.
-
-- [ ] **Export MIDI sequences**
-
-    It should be possible to export single sequences as a MIDI file, to allow migration between song files. Batch export is also an idea
-
-### Dreams (Unlikely to be worked on, but considered)
-
-- [ ] **Add JACK midi support [Jeremy Jongepier]**
-
-    seq24 currently only implements ALSA MIDI connectivity; a bridging application (a2jmidid) must be used to connect to Jack MIDI applications. Jack MIDI is a more modern and future-proof technology, and adding support to the program would improve performance and make it easier to use. 
     
-- [ ] **Port to Qt [Jeremy Jongepier]**
+- [ ] **Single window GUI, an IDE style interface, switchable in prefs [Louigi Verona, several others]**
 
-    seq24 is displayed using the GTK2 technology. This was made obsolete many years ago, and the program is still yet to be ported across to GTK3. A member of the community suggested switching to the Qt display system, as used by many other Linux audio applications (such as Qtractor and QJackCtl). This would make the GUI more flexible and allow better cross-platform support
+    Many users (myself included) find the multiple windowed architecture of the program difficult to use, and would prefer a single window mode. I intend to provide this using tabs at the top of the window. The old interface will still be available in the preferences dialog.     
+    
+- [ ] **Horizontal zoom in song mode**
+
+    In the sequence editing window, it is possible to scale the view of the notes (i.e. zoom in and out). This is not currently possible in the song editor, and I feel it would be beneficial to the user experience to support this. 
+
+- [ ] **Vertical scaling in song & edit mode, easier for visually impaired [Tilo Kremer]**
+
+    The rows containing notes and sequences in both of the editors have non-adjustable heights - which seems to present difficulties for the visually impaired (as reported on the mailing list). Having a vertical zoom would make the application much more usable for these people, and probably everyone else too - especially those on smaller screens.	
 	
-- [ ] **Add a double / half time switch for performances [Simon Katan]**
+- [ ] **Label keys correctly on loops past bank 1**
 
-    My supervisor suggested having a switch to play notes back at double/half time temporarily. This is inspired by Jazz musicians, and would increase the live performance possibilities with the program.
+    In the main window, keyboard shortcuts are only labelled for sequences on the first window. I do not see why this is the case - someone on the mailing list suggested this was due to there not being enough keys to have mapped to all 1024 possible sequences, but as the shortcuts only affect the ones currently displayed in the main window we only need 32 keys - plenty from a QWERTY keyboard.  
+    
     
 ### Shelved
 
@@ -182,7 +175,18 @@ Feature ideas postponed for various reasons, see the detail for each one.
 	
 - [ ] **Fix jack sync bug/reset button <- possibly fixed in 0.930**
 
-    During my time with the program, I sometimes noticed that the program would get slightly out of step with the main Jack sync, causing timing issues with other software and hardware. According to the changelog, this has allegedly been fixed in the recent update. I will keep an eye out for this buy, and if it appears again I will investigate. Feature shelved for now.
+    During my time with the program, I sometimes noticed that the program would get slightly out of step with the main Jack sync, causing timing issues with other software and hardware. 
+    According to the changelog, this has allegedly been fixed in the recent update. I will keep an eye out for this buy, and if it appears again I will investigate. Feature shelved for now.
+    
+- [ ] **Configurable rows/columns in Live window (Yvonnick Noel,Jeremy Jongepier)**
+
+    It was also suggested to make the main window resizeable, but I have decided instead to keep the main window size fixed. Instead, its size will be determined by the number of sequence rows & columns in each set. This will allow the user to different numbers amounts of sequences dependent on their preference and available screen space. 
+    It's unlikely I'll have time to do this before the project deadline as it will significantly change how the Live Frame functions - shelved
+    
+- [ ] **Fix bug where certain slots cannot contain loops**
+
+    Whilst working with the program, I frequently came up against the issue of some slots in the main window not allowing loops to be dragged into them. I would like to try and reproduce this bug if possible, and develop a fix. 
+    Now I have adapted the code for moving loops in the Live Frame, the circumstances surrounding this have changed. Shelved. 
 
 ### Completed
 
@@ -205,4 +209,16 @@ Feature ideas postponed for various reasons, see the detail for each one.
 - [x] **Remove live/song mode disparity [Jeremy Jongepier]**
 
     Currently the program has two playback modes, which are swapped between in the preferences dialog under "Jack Start Mode". "Live mode" ignores the Song Editor's data, and the sequences are started and stopped manually by the user. "Song Mode" plays sequences in the order drawn in the Song Editor, and the user is blocked from changing play states during playback. I originally wanted to make it easier to switch modes (by placing a switch in the main menu), but a member of the community suggested completely removing these modes - and after some thought I decided that this was the way to go.
+    
+- [x] **Add Record in song mode**
+
+    After removing the playback modes, I want to make it possible to record the triggering of loops into the song editor during playback. This will allow for a more traditional recording workflow - like overdubbing onto tape.
+    
+- [x] **Port to Qt [Jeremy Jongepier]**
+
+    seq24 is displayed using the GTK2 technology. This was made obsolete many years ago, and the program is still yet to be ported across to GTK3. A member of the community suggested switching to the Qt display system, as used by many other Linux audio applications (such as Qtractor and QJackCtl). This would make the GUI more flexible and allow better cross-platform support
+	
+- [x] **Window title should just have the song name**
+
+    Curently the program's window title contains the absolute path to the file currently being edited. This is not done by many other applications and seems messy to me - I would rather just display the .midi file name. 
 	
