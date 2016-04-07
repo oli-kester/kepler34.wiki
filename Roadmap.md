@@ -135,6 +135,10 @@ Features that are not essential to the success of this project, but would be nic
 - [ ] **Add MIDI manipulation plugin framework** [Simon Katan]
 
     Build an extensible MIDI plugin framework into the application, which allows users to author their own MIDI generation/manipulation systems in a simple text file. These rules are then applied to the sequence data to create new sequences, or alter existing ones in an interesting way. 
+
+- [ ] **Follow playhead**
+
+    Add a button in the song/sequence editor that will cause the viewport to follow the playhead
                
 ### Implemented on-the-fly
 
