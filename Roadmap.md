@@ -4,7 +4,7 @@ Some features are credited to members of the community - their names are in [squ
 
 By each date heading, all preceding tasks should have be completed
 
-- [ ] **Qt version has essential seq24 functionality**
+- [x] **Qt version has essential seq24 functionality**
 
     Ensure that Kepler34 has the basic seq24 functionality (sends/receives MIDI, has song & loop editing)
     
