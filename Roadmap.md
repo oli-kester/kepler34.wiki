@@ -26,7 +26,7 @@ By each date heading, all preceding tasks should have be completed
 
     Inspired by other sequencers such as Ableton Live, being able to colour the sequences would aid recognition for live playback - and make the software more enjoyable to use.	
 
-- [ ] **Add name of scene to the side when in song view**
+- [x] **Add name of scene to the side when in song view**
 
     Scenes (sets of sequences) are named at the bottom of the main window. I would like this to be displayed on the side of the song editor too, to allow quicker recognition of the sequence sets.
     
