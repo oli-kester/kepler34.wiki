@@ -18,7 +18,7 @@ By each date heading, all preceding tasks should have be completed
 
 	Build a proper, visual beat indicator to replace the current placeholder
 
-- [ ] **Sequence thumbnails**
+- [x] **Sequence thumbnails**
 
 	Port over the animated sequence thumbnails from seq24, and add some buttons to the empty sequence slots
 		
