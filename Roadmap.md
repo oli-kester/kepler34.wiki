@@ -10,11 +10,11 @@ By each date heading, all preceding tasks should have be completed
     
 ### 8th April	    
     
-- [ ] **Dialog and full saving/loading of user preferences**
+- [x] **Dialog and full saving/loading of user preferences**
 	
 	Complete the preferences dialog, and ensure saving & loading of settings happens properly
 
-- [ ] **Beat indicator**
+- [x] **Beat indicator**
 
 	Build a proper, visual beat indicator to replace the current placeholder
 
