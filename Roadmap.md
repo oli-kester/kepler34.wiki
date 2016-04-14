@@ -22,7 +22,7 @@ By each date heading, all preceding tasks should have be completed
 
 	Port over the animated sequence thumbnails from seq24, and add some buttons to the empty sequence slots
 		
-- [ ] **Loop colouring**
+- [x] **Loop colouring**
 
     Inspired by other sequencers such as Ableton Live, being able to colour the sequences would aid recognition for live playback - and make the software more enjoyable to use.	
 
