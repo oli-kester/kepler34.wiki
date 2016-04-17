@@ -36,7 +36,7 @@ By each date heading, all preceding tasks should have be completed
 
     Make Kepler34 more useful for programming percussion instruments by adding a hit-based drum sequence editor.
     
-- [ ] **Add one shot loops**
+- [x] **Add one shot loops**
 
     It is common in music performance to trigger a sound once on demand, then have it deactivate. This "one-shot" behaviour is currently only possible in seq24 by activating then de-activating a loop. I want to have a key combination that allows the triggering of loops only once, or to have a each loop's default trigger action configurable in the editor. 
 
