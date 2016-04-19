@@ -44,7 +44,7 @@ By each date heading, all preceding tasks should have be completed
 	
     If the start of a drawn MIDI sequence has a partial note, none of it is sounded. I think it should be played, as is usually the case with other DAWs (e.g. REAPER). Nevertheless, this behaviour will be configurable in the settings.      
     
-- [ ] **Relative velocity altering (REAPER style)**
+- [x] **Relative velocity altering (REAPER style)**
 
     Note velocities are currently redrawn in the sequence editor at the current mouse position - you cannot edit the value, only set it as a completely new one. In the REAPER DAW, it is possible to drag the top of each column to change many note velocities relative to their current position - I miss this functionality in seq24.       
 
