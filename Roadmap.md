@@ -32,7 +32,7 @@ By each date heading, all preceding tasks should have be completed
     
 ### 15th April        
             
-- [ ] **Percussion editor**
+- [x] **Percussion editor**
 
     Make Kepler34 more useful for programming percussion instruments by adding a hit-based drum sequence editor.
     
@@ -156,7 +156,7 @@ These changes are now going to be made as I code the new interface, rather than 
 
     When opening a sequence to edit the notes, the view can sometimes be originally focused on empty space, especially if the notes are at a high or low octave. I would like the window to focus on the first note in the sequence to quickly orient the user. 
     
-- [ ] **Single window GUI, an IDE style interface, switchable in prefs [Louigi Verona, several others]**
+- [x] **Single window GUI, an IDE style interface, switchable in prefs [Louigi Verona, several others]**
 
     Many users (myself included) find the multiple windowed architecture of the program difficult to use, and would prefer a single window mode. I intend to provide this using tabs at the top of the window. The old interface will still be available in the preferences dialog.     
     
@@ -168,7 +168,7 @@ These changes are now going to be made as I code the new interface, rather than 
 
     The rows containing notes and sequences in both of the editors have non-adjustable heights - which seems to present difficulties for the visually impaired (as reported on the mailing list). Having a vertical zoom would make the application much more usable for these people, and probably everyone else too - especially those on smaller screens.	
 	
-- [ ] **Label keys correctly on loops past bank 1**
+- [x] **Label keys correctly on loops past bank 1**
 
     In the main window, keyboard shortcuts are only labelled for sequences on the first window. I do not see why this is the case - someone on the mailing list suggested this was due to there not being enough keys to have mapped to all 1024 possible sequences, but as the shortcuts only affect the ones currently displayed in the main window we only need 32 keys - plenty from a QWERTY keyboard.  
     
