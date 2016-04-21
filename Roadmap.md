@@ -71,7 +71,7 @@ By each date heading, all preceding tasks should have be completed
 
     It is only possible to draw loops in song mode in multiples on the loop length, e.g. an eight bar loop can only be drawn every eight bars. The only way to get a loop placed outside of these slots is to draw, then drag it to the intended position. It would be handy to be able to start and stop the draw loop sequences anywhere on the sequence roll.
 
-- [ ] **Add redo in song mode**
+- [x] **Add redo in song mode**
 
     The sequence editor has full undo/redo support, however the song editor only supports undo. 
 
@@ -160,7 +160,7 @@ These changes are now going to be made as I code the new interface, rather than 
 
     Many users (myself included) find the multiple windowed architecture of the program difficult to use, and would prefer a single window mode. I intend to provide this using tabs at the top of the window. The old interface will still be available in the preferences dialog.     
     
-- [ ] **Horizontal zoom in song mode**
+- [x] **Horizontal zoom in song mode**
 
     In the sequence editing window, it is possible to scale the view of the notes (i.e. zoom in and out). This is not currently possible in the song editor, and I feel it would be beneficial to the user experience to support this. 
 
