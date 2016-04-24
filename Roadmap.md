@@ -40,7 +40,7 @@ By each date heading, all preceding tasks should have be completed
 
     It is common in music performance to trigger a sound once on demand, then have it deactivate. This "one-shot" behaviour is currently only possible in seq24 by activating then de-activating a loop. I want to have a key combination that allows the triggering of loops only once, or to have a each loop's default trigger action configurable in the editor. 
 
-- [ ] **Midi send if halfway through note (can be enabled / disabled in preferences)**
+- [x] **Midi send if halfway through note (can be enabled / disabled in preferences)**
 	
     If the start of a drawn MIDI sequence has a partial note, none of it is sounded. I think it should be played, as is usually the case with other DAWs (e.g. REAPER). Nevertheless, this behaviour will be configurable in the settings.      
     
@@ -48,7 +48,7 @@ By each date heading, all preceding tasks should have be completed
 
     Note velocities are currently redrawn in the sequence editor at the current mouse position - you cannot edit the value, only set it as a completely new one. In the REAPER DAW, it is possible to drag the top of each column to change many note velocities relative to their current position - I miss this functionality in seq24.       
 
-- [ ] **Add preference to snap / not snap recorded live sequence changes to sequence length**
+- [x] **Add preference to snap / not snap recorded live sequence changes to sequence length**
 
     When live sequence changes are recorded to the song data, they are currently not snapped to the sequence length. It should be possible to choose whether or not they do.
     
