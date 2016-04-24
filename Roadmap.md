@@ -54,7 +54,7 @@ By each date heading, all preceding tasks should have be completed
     
 ### 22nd April        
 
-- [ ] **Space to toggle playback**
+- [x] **Space to toggle playback**
 
     The spacebar should toggle play/pause in line with other audio apps, rather than the current Space/Escape triggering.
     
