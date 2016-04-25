@@ -140,7 +140,7 @@ Features that are not essential to the success of this project, but would be nic
 
     Add a button in the song/sequence editor that will cause the viewport to follow the playhead
 
-- [ ] **Configurable note height for editor** [Louigi Verona]
+- [x] **Configurable note height for editor** [Louigi Verona]
 
     Add an option in the preferences, and perhaps in the editor itself, to allow for modification of the note height in the sequence editor
                
