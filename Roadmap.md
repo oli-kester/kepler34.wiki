@@ -58,7 +58,7 @@ By each date heading, all preceding tasks should have be completed
 
     The spacebar should toggle play/pause in line with other audio apps, rather than the current Space/Escape triggering.
     
-- [ ] **Add note stop/panic button (also reset jack sync?)**
+- [x] **Add note stop/panic button (also reset jack sync?)**
 
     A button to send MIDI-OFF to all note channels will be handy in the case of stuck notes or glitches (within the application or externally). This button could also perform a global Jack sync reset (the need for a sync reset might be lesser if the bug for it is fixed in the 0.93 update).
     I now think I'll rope this in with the "stop" button.
