@@ -63,7 +63,7 @@ By each date heading, all preceding tasks should have be completed
     A button to send MIDI-OFF to all note channels will be handy in the case of stuck notes or glitches (within the application or externally). This button could also perform a global Jack sync reset (the need for a sync reset might be lesser if the bug for it is fixed in the 0.93 update).
     I now think I'll rope this in with the "stop" button.
 
-- [ ] **Click time bar to position transport**
+- [x] **Click time bar to position transport**
 
     Currently it is not possible to skip to any point in playback - you are only able to restart the playhead at zero by clicking stop, then play. I would like to add the ability to click anywhere on the time ticker at the top of the window to reposition the playhead. If enabled, this change is synchronized to all other Jack connected applications using Jack Sync.
     
