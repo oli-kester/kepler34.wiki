@@ -67,7 +67,7 @@ By each date heading, all preceding tasks should have be completed
 
     Currently it is not possible to skip to any point in playback - you are only able to restart the playhead at zero by clicking stop, then play. I would like to add the ability to click anywhere on the time ticker at the top of the window to reposition the playhead. If enabled, this change is synchronized to all other Jack connected applications using Jack Sync.
     
-- [ ] **Draw and re-position snap in song mode should behave identically**
+- [x] **Draw and re-position snap in song mode should behave identically**
 
     It is only possible to draw loops in song mode in multiples on the loop length, e.g. an eight bar loop can only be drawn every eight bars. The only way to get a loop placed outside of these slots is to draw, then drag it to the intended position. It would be handy to be able to start and stop the draw loop sequences anywhere on the sequence roll.
 
