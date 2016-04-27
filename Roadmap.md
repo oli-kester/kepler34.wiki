@@ -75,7 +75,7 @@ By each date heading, all preceding tasks should have be completed
 
     The sequence editor has full undo/redo support, however the song editor only supports undo. 
 
-- [ ] **Add Box select in song editor (REAPER style)**
+- [x] **Add Box select in song editor (REAPER style)**
 
     The sequence editor as a left-click box selection tool for editing multiple notes at once - it would be great if this could be done in the song editor too with entire loops - currently Ctrl+Click (one by one) is the only way to multi-select.
 	
