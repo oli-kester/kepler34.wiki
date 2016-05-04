@@ -79,7 +79,7 @@ By each date heading, all preceding tasks should have be completed
 
     The sequence editor as a left-click box selection tool for editing multiple notes at once - it would be great if this could be done in the song editor too with entire loops - currently Ctrl+Click (one by one) is the only way to multi-select.
 	
-- [ ] **New logo**
+- [x] **New logo**
 	
     New title logo for Kepler34, other redesigned logos as necessary
     
